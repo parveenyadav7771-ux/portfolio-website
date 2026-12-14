@@ -9,10 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400&family=Inter:wght@400&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1E1E1E;--grey:#666666;--label:#9196A4;--pill:rgba(7,7,8,.05);--field:#F2F2F2;--hair:#E8E8E8;--blue:#025ACE;--media:960px;--inset:80px}
+.field video{border:1px solid var(--hair);background:#fff}
+
+:root{--ink:#1E1E1E;--grey:#666666;--label:#9196A4;--pill:rgba(7,7,8,.05);--field:#F0F5FF;--hair:#DCE5F4;--blue:#025ACE;--media:960px;--inset:80px}
 html{color-scheme:light only}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:var(--ink);font:400 18px/28px Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/31px Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,dl,dd,figure{margin:0;font-weight:400}
 a{color:inherit}
 img,video{display:block;max-width:100%;height:auto}
@@ -20,17 +22,17 @@ img,video{display:block;max-width:100%;height:auto}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none !important;animation:none !important}}
 .page{max-width:calc(var(--media) + 64px);margin:0 auto;padding:0 32px}
 .t{padding:0 var(--inset)}
-.label{display:block;font-size:16px;line-height:24px;color:var(--label)}
+.label{display:block;font-size:16px;line-height:26px;color:var(--label)}
 .block{margin-top:112px}
 .label+*{margin-top:12px}
 p+p{margin-top:16px}
 .media{margin-top:56px}
-.cap{font-size:15px;line-height:22px;color:var(--grey);margin-top:14px}
+.cap{font-size:15px;line-height:24px;color:var(--grey);margin-top:14px}
 .field{background:var(--field);padding:56px 64px}
 .field img{border:1px solid var(--hair);background:#fff}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;align-items:start}
-.split .side p{font-size:17px;line-height:26px}
+.split .side p{font-size:17px;line-height:29px}
 .split .side p+p{margin-top:18px}
 .quote{font-family:'Inter Tight',Inter,sans-serif;font-size:30px;line-height:38px;letter-spacing:-0.01em;margin-top:44px}
 .quote+p{margin-top:28px}
@@ -55,9 +57,10 @@ p+p{margin-top:16px}
 .top h1{font-family:'Inter Tight',Inter,sans-serif;font-size:clamp(34px,3vw + 18px,48px);line-height:1.2;letter-spacing:-0.02em;max-width:800px}
 .top .sub{color:var(--grey);margin-top:12px;max-width:620px}
 .top .pills{margin-top:24px}
-.hero{margin-top:48px;background:var(--blue);padding:56px 64px 0}
+.hero{margin-top:48px;background:var(--field);padding:56px 64px 0}
+.hero img{border:1px solid var(--hair);border-bottom:0;border-radius:12px 12px 0 0;background:#fff}
 .meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;margin-top:80px}
-.meta dd{font-size:17px;line-height:26px;margin-top:6px}
+.meta dd{font-size:17px;line-height:28px;margin-top:6px}
 @media (max-width:820px){.hero{padding:24px 24px 0}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding-top:56px}}
 </style>
 <nav class="nav" aria-label="Site">
@@ -121,8 +124,8 @@ p+p{margin-top:16px}
 
 <style>
 .rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:36px}
-.rules p{margin:0;font-size:17px;line-height:26px}
-.rules span{display:block;color:var(--grey);margin-top:2px}
+.rules p{margin:0;font-size:17px;line-height:29px}
+.rules span{display:block;color:var(--grey);margin-top:4px}
 @media (max-width:820px){.rules{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="block t" aria-label="Rules first">
@@ -195,14 +198,14 @@ p+p{margin-top:16px}
 </section>
 
 <style>
-.res{margin-top:36px;font-size:17px;line-height:26px;font-variant-numeric:tabular-nums}
+.res{margin-top:36px;font-size:17px;line-height:29px;font-variant-numeric:tabular-nums}
 .res div{display:grid;grid-template-columns:minmax(0,1fr) 80px 80px 80px;gap:12px;padding:10px 0}
 .res .h{color:var(--label);font-size:16px}
 .res span:not(:first-child){text-align:right}
 .res .f{color:#C2312E}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin-top:56px}
 .nums b{display:block;font-family:'Inter Tight',Inter,sans-serif;font-weight:400;font-size:44px;line-height:52px;letter-spacing:-0.02em}
-.nums span{display:block;font-size:16px;line-height:24px;color:var(--grey);margin-top:6px}
+.nums span{display:block;font-size:16px;line-height:26px;color:var(--grey);margin-top:6px}
 @media (max-width:640px){.res div{grid-template-columns:minmax(0,1fr) 52px 52px 52px}.nums{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="block" aria-label="Round 2">
@@ -239,8 +242,8 @@ p+p{margin-top:16px}
 
 <section class="block" aria-label="Prototype">
  <div class="t"><h2 class="label">The prototype</h2></div>
- <figure class="media" style="margin-top:24px"><video src="video/flow-accept-to-paid.mp4" poster="video/flow-accept-to-paid-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Accept a deal through to payout" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video><figcaption class="cap t">Accept a deal, get paid.</figcaption></figure>
- <figure class="media" style="margin-top:48px"><video src="video/flow-home-payouts.mp4" poster="video/flow-home-payouts-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Home to stuck payouts and payout history" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video><figcaption class="cap t">Where is my money? From Home to payout history.</figcaption></figure>
+ <figure class="media" style="margin-top:24px"><div class="field"><video src="video/flow-accept-to-paid.mp4" poster="video/flow-accept-to-paid-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Accept a deal through to payout" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video></div><figcaption class="cap t">Accept a deal, get paid.</figcaption></figure>
+ <figure class="media" style="margin-top:48px"><div class="field"><video src="video/flow-home-payouts.mp4" poster="video/flow-home-payouts-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Home to stuck payouts and payout history" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video></div><figcaption class="cap t">Where is my money? From Home to payout history.</figcaption></figure>
 </section>
 
 <section class="block" aria-label="Design system">
