@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaper web dashboard case study v6</title>
+<meta name="claude:search" content="A minimal product design case study page for a cashback and card-deals web dashboard redesign, set in Inter at one weight with large edge-to-edge screens, grey section labels, pill tags, before and after sliders, prototype videos and usability test results. Portfolio case study.">
+<meta name="color-scheme" content="light only">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400&family=Inter:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E1E1E;--grey:#666666;--label:#9196A4;--pill:rgba(7,7,8,.05);--field:#F2F2F2;--hair:#E8E8E8;--blue:#025ACE;--media:960px;--inset:80px}
+html{color-scheme:light only}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/28px Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,figure{margin:0;font-weight:400}
+a{color:inherit}
+img,video{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none !important;animation:none !important}}
+.page{max-width:calc(var(--media) + 64px);margin:0 auto;padding:0 32px}
+.t{padding:0 var(--inset)}
+.label{display:block;font-size:16px;line-height:24px;color:var(--label)}
+.block{margin-top:112px}
+.label+*{margin-top:12px}
+p+p{margin-top:16px}
+.media{margin-top:56px}
+.cap{font-size:15px;line-height:22px;color:var(--grey);margin-top:14px}
+.field{background:var(--field);padding:56px 64px}
+.field img{border:1px solid var(--hair);background:#fff}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;align-items:start}
+.split .side p{font-size:17px;line-height:26px}
+.split .side p+p{margin-top:18px}
+.quote{font-family:'Inter Tight',Inter,sans-serif;font-size:30px;line-height:38px;letter-spacing:-0.01em;margin-top:44px}
+.quote+p{margin-top:28px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-size:13px;line-height:20px;padding:6px 12px;border-radius:999px;background:var(--pill)}
+@media (max-width:820px){:root{--inset:0px}.page{padding:0 20px}.split,.pair{grid-template-columns:minmax(0,1fr)}.field{padding:24px}.block{margin-top:80px}.quote{font-size:24px;line-height:32px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:20px 0}
+.word{font-family:'Inter Tight',Inter,sans-serif;font-size:17px;line-height:16px;letter-spacing:-0.02em;text-decoration:none;text-transform:lowercase}
+.mid{display:flex;gap:10px;justify-content:center}
+.mid a,.cta{font-size:15px;line-height:16px;text-decoration:none;padding:8px 16px;border-radius:999px;background:var(--pill);white-space:nowrap}
+.mid a:hover{background:rgba(7,7,8,.09)}
+.cta{justify-self:end;background:#0D0D0D;color:#fff;font-size:14px;padding:9px 16px}
+.cta:hover{background:#333}
+@media (max-width:700px){.mid{display:none}.nav{grid-template-columns:1fr auto}}
+.top{padding-top:96px}
+.top h1{font-family:'Inter Tight',Inter,sans-serif;font-size:clamp(34px,3vw + 18px,48px);line-height:1.2;letter-spacing:-0.02em;max-width:800px}
+.top .sub{color:var(--grey);margin-top:12px;max-width:620px}
+.top .pills{margin-top:24px}
+.hero{margin-top:48px;background:var(--blue);padding:56px 64px 0}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;margin-top:80px}
+.meta dd{font-size:17px;line-height:26px;margin-top:6px}
+@media (max-width:820px){.hero{padding:24px 24px 0}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding-top:56px}}
+</style>
+<nav class="nav" aria-label="Site">
+ <a class="word" href="/" id="top">Parveen<br>Yadav</a>
+ <div class="mid"><a href="/#work">Work</a><a href="/#lab">Lab</a><a href="https://drive.google.com/file/d/1jLp5BcrLn5L6Jg5_PH0InyE1tCLZwG8m/view?usp=sharing">Resume</a></div>
+ <a class="cta" href="mailto:parveenyadav7771@gmail.com">Say hello</a>
+</nav>
+
+<header class="top">
+ <h1>Showing cardholders where their money is, and what to do next</h1>
+ <p class="sub">Redesigning Yaper's desktop dashboard, where every deal is a small loan from the user.</p>
+ <div class="pills"><span>Fintech</span><span>Desktop web</span><span>Tested in two rounds</span></div>
+</header>
+<div class="hero"><img src="img/home.webp" alt="The redesigned Home: a money card showing ₹1,66,038 on the way, split by who has to act, and one list of orders in progress" width="2880" height="2508"></div>
+
+<dl class="meta t">
+ <div><dt class="label">Role</dt><dd>Senior Product Designer</dd></div>
+ <div><dt class="label">Team</dt><dd>Founders, PM and engineering</dd></div>
+ <div><dt class="label">Responsibilities</dt><dd>Rules, interaction design, UI, prototyping, testing</dd></div>
+ <div><dt class="label">Duration</dt><dd>May – June 2026</dd></div>
+</dl>
+
+<section class="block t" aria-label="Overview">
+ <h2 class="label">Overview</h2>
+ <p>On Yaper, a cardholder accepts a deal, has 40 minutes to buy on Amazon or Flipkart with a named card, ships it to a partner merchant, and gets the full amount back plus a reward, 2 business days after the merchant verifies delivery. Until then, it's their money in someone else's hands.</p>
+ <p>The desktop dashboard showed every figure, but people still had to work out the answers themselves: what they actually earn, what to do next, and who an order is waiting on.</p>
+</section>
+
+<section class="block t" aria-label="Goal">
+ <h2 class="label">Goal</h2>
+ <p>Make every screen answer two questions at a glance. Where is my money? And is it waiting on me?</p>
+</section>
+
+<style>
+.ba{position:relative;width:100%;aspect-ratio:var(--ar);overflow:hidden;background:#fff;border:1px solid var(--hair);user-select:none;-webkit-user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;pointer-events:none;border:0 !important}
+.ba .after{clip-path:inset(0 0 0 var(--ba))}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--ba);width:1px;background:var(--ink);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--ba);width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;background:#0D0D0D;color:#fff;display:grid;place-items:center;pointer-events:none}
+.ba .tg{position:absolute;bottom:12px;font-size:12px;line-height:16px;padding:4px 10px;border-radius:999px;background:#0D0D0D;color:#fff;pointer-events:none}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:3px}
+</style>
+<section class="block" aria-label="Where it started">
+ <div class="t">
+  <h2 class="label">Where it started</h2>
+  <div class="split">
+   <p>The numbers were all there. The answers weren't.</p>
+   <div class="side">
+    <p>The reward was one line in an accounting table, "before deductions".</p>
+    <p>Reopen store, submit order ID and copy details all looked like equal actions.</p>
+    <p>A green "Accepted" badge looked like success, the same colour as money received.</p>
+   </div>
+  </div>
+ </div>
+ <figure class="media">
+  <div class="field"><div class="ba" style="--ba:50%;--ar:1440/900"><img src="img/before-deal-details.webp" alt="Old Deal Details with an accounting-style payout table" width="2880" height="2020"><img class="after" src="img/deal-details.webp" alt="Redesigned Deal Details with a sticky money panel" width="2880" height="1800"><span class="tg" style="left:12px">Before</span><span class="tg" style="right:12px">After</span><span class="line"></span><span class="knob" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"></path></svg></span><input type="range" min="0" max="100" value="50" aria-label="Compare the old and redesigned Deal Details"></div></div>
+  <figcaption class="cap t">Deal Details, before and after. Drag to compare.</figcaption>
+ </figure>
+</section>
+
+<style>
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:36px}
+.rules p{margin:0;font-size:17px;line-height:26px}
+.rules span{display:block;color:var(--grey);margin-top:2px}
+@media (max-width:820px){.rules{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="block t" aria-label="Rules first">
+ <h2 class="label">Rules first</h2>
+ <p>Before drawing anything, I went through the edge cases with the team one question at a time. Most answers made the product smaller.</p>
+ <div class="rules">
+  <p>Is the delivery deadline real?<span>Yes, so no "deliver by" on deal cards.</span></p>
+  <p>What if verification fails?<span>Support handles it, so no dispute flow.</span></p>
+  <p>When does the 2-day clock start?<span>At verification, so the copy names it.</span></p>
+  <p>Can users edit an order ID?<span>Only via Support, so a confirm step first.</span></p>
+  <p>Can users release a deal?<span>No, it only expires, so no cancel button.</span></p>
+  <p>What does "cancelled" mean?<span>The store cancelled, so a secondary report action.</span></p>
+ </div>
+</section>
+
+<section class="block" aria-label="Version 1">
+ <div class="t">
+  <h2 class="label">Version 1 · Put the money on every screen</h2>
+  <div class="split">
+   <p>If people can see what they pay, what comes back and what they earn, trust follows. So I rebuilt every screen around those three numbers, and gave each order stage one job.</p>
+   <div class="side">
+    <p>A sticky money panel: pay ₹14,249, get ₹14,513 back, earn ₹264.</p>
+    <p>On Accepted, the order ID field leads, and the address has a copy icon on every line.</p>
+    <p>A sidebar with Home, Deals, Orders and Support, so it feels like a personal dashboard.</p>
+   </div>
+  </div>
+ </div>
+ <figure class="media">
+  <div class="field"><div class="ba" style="--ba:50%;--ar:1440/930"><img src="img/before-order-accepted.webp" alt="Old Order Details with three competing buttons" width="2880" height="2244"><img class="after" src="img/accepted.webp" alt="Redesigned Order Details, Accepted stage" width="2880" height="1860"><span class="tg" style="left:12px">Before</span><span class="tg" style="right:12px">After</span><span class="line"></span><span class="knob" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"></path></svg></span><input type="range" min="0" max="100" value="50" aria-label="Compare the old and redesigned Order Details"></div></div>
+  <figcaption class="cap t">Order Details on Accepted: three equal buttons became one job.</figcaption>
+ </figure>
+ <div class="pair" style="margin-top:20px">
+  <div class="field" style="padding:32px"><img loading="lazy" src="img/shipped-crop.webp" alt="Shipped stage" width="2384" height="1300"></div>
+  <div class="field" style="padding:32px"><img loading="lazy" src="img/paid-crop.webp" alt="Paid stage" width="2384" height="1300"></div>
+ </div>
+ <div class="t" style="margin-top:56px">
+  <h3 class="label">Why it fell short</h3>
+  <p>Home showed four equal stat boxes and two lists that repeated the same three orders, and "Accepted" was the same green as "Paid". I'd put the right numbers on every screen. I hadn't told anyone what to do with them.</p>
+ </div>
+</section>
+
+<section class="block" aria-label="Version 2">
+ <div class="t">
+  <h2 class="label">Version 2 · Organise around who has to act</h2>
+  <p>The question people carried wasn't "what stage is this?"</p>
+  <p class="quote">"Is this waiting on me?"</p>
+  <p>So Home became one money card, ₹1,66,038 on the way, split into ₹1,28,696 that needs the user and ₹37,342 with the merchant, and one list where each order appears once, with its next action. Badges now say who acts, not which stage it is.</p>
+ </div>
+ <figure class="media">
+  <div class="field"><div class="ba" style="--ba:50%;--ar:2880/2364"><img src="img/home-v1.webp" alt="First Home: four equal stat boxes and two lists repeating the same orders" width="2880" height="2364"><img class="after" src="img/home.webp" alt="Final Home: one money card split by who acts, and one list" width="2880" height="2508"><span class="tg" style="left:12px">First version</span><span class="tg" style="right:12px">Final</span><span class="line"></span><span class="knob" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"></path></svg></span><input type="range" min="0" max="100" value="50" aria-label="Compare the first and final Home"></div></div>
+  <figcaption class="cap t">Home, first version and final. Drag to compare.</figcaption>
+ </figure>
+ <div class="t split" style="margin-top:56px">
+  <div><h3 class="label">Trade-off</h3><p>One list made each row denser: a tracker, a badge, an amount and an action side by side.</p></div>
+  <div><h3 class="label">Why I accepted it</h3><p>Seeing the same order twice cost more attention than reading one fuller row.</p></div>
+ </div>
+</section>
+
+<section class="block" aria-label="Version 3">
+ <div class="t">
+  <h2 class="label">Version 3 · Two words broke the clearest screen</h2>
+  <p>In a small first round with current cardholders, the core flow worked without help. One task didn't: asked why two payouts were stuck, a participant said both were with the merchant. The iPhone was waiting on them.</p>
+  <p class="quote">"Waiting on you" read as "waiting". Not as "your move".</p>
+  <p>The next day the badge became "Action needed", every row said the action in words, and the Orders columns became "You paid store" and "Back to you".</p>
+ </div>
+ <figure class="media">
+  <div class="field" style="display:grid;gap:20px"><img loading="lazy" src="img/rows-before.webp" alt="Orders in progress before the fix" width="2192" height="824"><img loading="lazy" src="img/rows-after.webp" alt="Orders in progress after the fix" width="2192" height="824"></div>
+  <figcaption class="cap t">Orders in progress, before (top) and after the fix.</figcaption>
+ </figure>
+</section>
+
+<style>
+.res{margin-top:36px;font-size:17px;line-height:26px;font-variant-numeric:tabular-nums}
+.res div{display:grid;grid-template-columns:minmax(0,1fr) 80px 80px 80px;gap:12px;padding:10px 0}
+.res .h{color:var(--label);font-size:16px}
+.res span:not(:first-child){text-align:right}
+.res .f{color:#C2312E}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin-top:56px}
+.nums b{display:block;font-family:'Inter Tight',Inter,sans-serif;font-weight:400;font-size:44px;line-height:52px;letter-spacing:-0.02em}
+.nums span{display:block;font-size:16px;line-height:24px;color:var(--grey);margin-top:6px}
+@media (max-width:640px){.res div{grid-template-columns:minmax(0,1fr) 52px 52px 52px}.nums{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="block" aria-label="Round 2">
+ <div class="t">
+  <h2 class="label">Round 2 · The screens worked for cardholders. Newcomers needed the model.</h2>
+  <p>Six people on the updated prototype: three current cardholders and three who had never used Yaper, after a pilot I kept out of the results. Same six tasks.</p>
+  <div class="res" role="table" aria-label="Round 2 results, out of 6 participants">
+   <div class="h" role="row"><span role="columnheader">Task</span><span role="columnheader">Success</span><span role="columnheader">Difficulty</span><span role="columnheader">Failed</span></div>
+   <div role="row"><span role="cell">Explain the Redmi deal</span><span role="cell">3</span><span role="cell">2</span><span role="cell" class="f">1</span></div>
+   <div role="row"><span role="cell">Predict what Accept does</span><span role="cell">3</span><span role="cell">1</span><span role="cell" class="f">2</span></div>
+   <div role="row"><span role="cell">Return and confirm the ID</span><span role="cell">3</span><span role="cell">2</span><span role="cell" class="f">1</span></div>
+   <div role="row"><span role="cell">Recover after expiry</span><span role="cell">4</span><span role="cell">2</span><span role="cell">0</span></div>
+   <div role="row"><span role="cell">Explain both payout delays</span><span role="cell">2</span><span role="cell">2</span><span role="cell" class="f">2</span></div>
+   <div role="row"><span role="cell">Find past payments</span><span role="cell">4</span><span role="cell">1</span><span role="cell" class="f">1</span></div>
+  </div>
+  <div class="nums">
+   <div><b>0 of 18</b><span>tasks failed by current cardholders</span></div>
+   <div><b>7 of 18</b><span>tasks failed by newcomers, every failure in the round</span></div>
+   <div><b>4 / 5</b><span>how sure one newcomer was of a wrong answer</span></div>
+  </div>
+  <p style="margin-top:56px">Newcomers expected Amazon to pass the order number to Yaper by itself. One searched Amazon for a sync message; another stalled there and never came back. The same two believed the iPhone order would update on its own, so "Action needed" didn't help: they didn't know there was an action.</p>
+  <p class="quote">"I kept looking for a message saying Amazon had sent the order number."</p>
+  <p>The net reward also hid: two corrected their answer after opening the breakdown, and one kept the gross ₹270 instead of ₹264.</p>
+ </div>
+ <div class="pair media">
+  <figure><div class="field" style="padding:40px"><img loading="lazy" src="img/panel-before.webp" alt="Deal panel before round 2" width="800" height="806"></div><figcaption class="cap">Before</figcaption></figure>
+  <figure><div class="field" style="padding:40px"><img loading="lazy" src="img/panel-after.webp" alt="Deal panel after round 2, with a no-sync note and the net reward inside the bank credit" width="800" height="1014"></div><figcaption class="cap">After: a no-sync note before Accept, and the net reward inside the bank credit</figcaption></figure>
+ </div>
+ <div class="t split" style="margin-top:56px">
+  <div><h3 class="label">Trade-off</h3><p>The decision panel got taller, with one more block between the numbers and the button.</p></div>
+  <div><h3 class="label">Why I accepted it</h3><p>A newcomer who doesn't come back loses the deal and leaves their money in limbo. One extra block costs less.</p></div>
+ </div>
+</section>
+
+<section class="block" aria-label="Prototype">
+ <div class="t"><h2 class="label">The prototype</h2></div>
+ <figure class="media" style="margin-top:24px"><video src="video/flow-accept-to-paid.mp4" poster="video/flow-accept-to-paid-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Accept a deal through to payout" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video><figcaption class="cap t">Accept a deal, get paid.</figcaption></figure>
+ <figure class="media" style="margin-top:48px"><video src="video/flow-home-payouts.mp4" poster="video/flow-home-payouts-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Home to stuck payouts and payout history" style="width:100%;aspect-ratio:1440/900;background:var(--field)"></video><figcaption class="cap t">Where is my money? From Home to payout history.</figcaption></figure>
+</section>
+
+<section class="block" aria-label="Design system">
+ <div class="t">
+  <h2 class="label">Design system</h2>
+  <div class="split">
+   <p>The redesign showed where the Yaper Design System fell short on web. These were built and tested in the prototype first.</p>
+   <div class="side">
+    <p>Status tones based on who acts, and subtle surfaces.</p>
+    <p>A 20px section title, amounts with tabular numbers, small labels.</p>
+    <p>Button sizes S 32, M 40, L 48, matched to input height.</p>
+    <p>Status badge, trackers, order row, compact deal card, select and tabs.</p>
+   </div>
+  </div>
+ </div>
+ <div class="field media" style="display:flex;flex-direction:column;align-items:center;gap:36px"><img loading="lazy" src="img/badges.webp" alt="Status badge set" width="1056" height="120" style="width:min(528px,100%);border:0;background:none"><img loading="lazy" src="img/deal-compact.webp" alt="Compact deal card, default and hover" width="1144" height="654" style="width:min(572px,100%)"></div>
+</section>
+
+<section class="block t" aria-label="How I worked">
+ <h2 class="label">How I worked</h2>
+ <p>I worked with Claude connected to Figma to speed up the repetitive parts of iteration: exploring variants, keeping badges, buttons and type consistent across 31 screens, and checking that every prototype path worked. It's a big part of why three versions and two rounds of testing fit into a short timeline.</p>
+</section>
+
+<section class="block t" aria-label="What I learned">
+ <h2 class="label">What I learned</h2>
+ <p>The first version got the numbers right. The second got the structure right. The third got the words right. Round 2 showed the words only work for people who already know how a deal travels. Newcomers needed the model, not just the button.</p>
+ <p>I also got things wrong along the way: my first round leaned on people who knew the product, my first Home repeated itself, and putting off the design system let badges, buttons and titles drift until a consistency pass.</p>
+</section>
+
+<section class="block t" aria-label="What's next">
+ <h2 class="label">What's next</h2>
+ <p>Retest the return-trip note and the net-reward line with newcomers. Once live, watch how many payouts sit at "Action needed", and for how long, and how often people ask support where their money is.</p>
+</section>
+
+<style>
+.next{display:block;text-decoration:none;margin-top:144px}
+.next img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:16px;transition:opacity .3s}
+.next:hover img{opacity:.92}
+.next .row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px;flex-wrap:wrap}
+.next h3{font-size:20px;line-height:27px}
+.next p{color:var(--grey);margin-top:6px}
+.foot{background:#000;color:#fff;margin:120px calc(50% - 50vw) 0;padding:80px max(32px,calc(50vw - 480px)) 40px}
+.foot h2{font-family:'Inter Tight',Inter,sans-serif;font-size:clamp(26px,2.4vw + 14px,36px);line-height:1.3;letter-spacing:-0.01em;max-width:560px}
+.foot .go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#fff;color:#000;border-radius:999px;padding:6px 16px 6px 6px;font-size:14px;text-decoration:none}
+.foot .go i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#000;color:#fff;font-style:normal;font-size:13px}
+.foot .end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:96px;font-size:14px;color:#ddd}
+.foot .end a{color:#ddd;text-decoration:none}
+</style>
+<a class="next" href="/yaper-design-system/" aria-label="Next project: Yaper Design System">
+ <span class="label">Next project</span>
+ <img loading="lazy" src="img/next-ds.webp" alt="Yaper Design System screens" width="1672" height="941">
+ <div class="row"><div><h3>Yaper Design System</h3><p>Building the system behind the product</p></div><div class="pills"><span>Yaper</span><span>System</span></div></div>
+</a>
+
+<footer class="foot">
+ <h2>Have a project in mind? I'm always up for interesting problems, collaborations, or a good design conversation.</h2>
+ <a class="go" href="mailto:parveenyadav7771@gmail.com"><i>→</i>Say hello</a>
+ <div class="end"><span><a href="https://linkedin.com/in/pypxpz">LinkedIn</a> · <a href="https://medium.com/@parveenyadav7771">Medium</a></span><span>© 2026 Parveen Yadav</span></div>
+</footer>
+
+</div>
+<script>{
+for(const b of document.querySelectorAll('.ba')){const r=b.querySelector('input');r.addEventListener('input',()=>b.style.setProperty('--ba',r.value+'%'));}
+}</script>
+</body>
+</html>
