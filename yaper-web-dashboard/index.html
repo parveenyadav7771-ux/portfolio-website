@@ -42,6 +42,24 @@ p+p{margin-top:16px}
 </style>
 </head>
 <body>
+<style>
+.snav-wrap,.sfoot-wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px);box-sizing:border-box}
+.snav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding:24px 0;border-bottom:1px solid #EBEBEB;font-size:16px;line-height:1.6}
+.snav>a{text-decoration:none;color:var(--ink)}
+.snav div{display:flex;flex-wrap:wrap;gap:4px 20px}
+.snav div a{color:var(--grey);text-decoration:none;padding:10px 0}
+.snav div a:hover,.sback:hover{color:var(--ink)}
+.sback{display:inline-flex;align-items:center;gap:6px;min-height:40px;font-size:16px;line-height:24px;color:var(--grey);text-decoration:none}
+.top .sback{margin-bottom:20px}
+.top .kicker{display:block;color:var(--label);font-size:16px;line-height:24px;margin-bottom:16px}
+.endback{margin-top:56px}
+.sfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:24px 0 48px;margin-top:96px;border-top:1px solid #EBEBEB;color:var(--grey);font-size:14px;line-height:22px}
+.sfoot a{color:var(--grey)}
+</style>
+<div class="snav-wrap"><nav class="snav" aria-label="Site">
+ <a href="/" id="top">Parveen Yadav</a>
+ <div><a href="/#work">Work</a><a href="/#lab">Lab</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
+</nav></div>
 <div class="page">
 
 <style>
@@ -63,13 +81,10 @@ p+p{margin-top:16px}
 .meta dd{font-size:17px;line-height:28px;margin-top:6px}
 @media (max-width:820px){.hero{padding:24px 24px 0}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding-top:56px}}
 </style>
-<nav class="nav" aria-label="Site">
- <a class="word" href="/" id="top">Parveen<br>Yadav</a>
- <div class="mid"><a href="/#work">Work</a><a href="/#lab">Lab</a><a href="https://drive.google.com/file/d/1jLp5BcrLn5L6Jg5_PH0InyE1tCLZwG8m/view?usp=sharing">Resume</a></div>
- <a class="cta" href="mailto:parveenyadav7771@gmail.com">Say hello</a>
-</nav>
 
 <header class="top">
+ <a class="sback" href="/#work"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>All work</a>
+ <span class="kicker">Yaper Web Dashboard · Desktop redesign</span>
  <h1>Showing cardholders where their money is, and what to do next</h1>
  <p class="sub">Redesigning Yaper's desktop dashboard, where every deal is a small loan from the user.</p>
  <div class="pills"><span>Fintech</span><span>Desktop web</span><span>Tested in two rounds</span></div>
@@ -298,13 +313,10 @@ p+p{margin-top:16px}
  <div class="row"><div><h3>Yaper Design System</h3><p>Building the system behind the product</p></div><div class="pills"><span>Yaper</span><span>System</span></div></div>
 </a>
 
-<footer class="foot">
- <h2>Have a project in mind? I'm always up for interesting problems, collaborations, or a good design conversation.</h2>
- <a class="go" href="mailto:parveenyadav7771@gmail.com"><i>→</i>Say hello</a>
- <div class="end"><span><a href="https://linkedin.com/in/pypxpz">LinkedIn</a> · <a href="https://medium.com/@parveenyadav7771">Medium</a></span><span>© 2026 Parveen Yadav</span></div>
-</footer>
+<a class="sback endback" href="/#work"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back to all work</a>
 
 </div>
+<div class="sfoot-wrap"><footer class="sfoot"><span>© 2026 Parveen Yadav</span><a href="#top">Back to top ↑</a></footer></div>
 <script>{
 for(const b of document.querySelectorAll('.ba')){const r=b.querySelector('input');r.addEventListener('input',()=>b.style.setProperty('--ba',r.value+'%'));}
 }</script>
