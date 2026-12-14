@@ -32,6 +32,10 @@ section p{font-size:17px !important;line-height:26px !important}
 .cs-sec{gap:40px !important}
 .cs-k{color:var(--faint) !important}
 .cs-h1,.cs-h2{letter-spacing:-0.02em !important}
+.pv-card span[style*="color: var(--faint)"]{align-self:flex-start}
+[style*="minmax(min(100%, 240px)"] .pv-card span[style*="font-weight: 500"]{font-size:17px !important;line-height:24px !important}
+[style*="minmax(min(100%, 240px)"] .pv-card span[style*="color: var(--muted)"]{font-size:15px !important;line-height:22px !important}
+[style*="minmax(min(100%, 240px)"] .pv-card span[style*="color: var(--faint)"]{font-size:12px !important;line-height:18px !important;padding:3px 10px;margin-top:8px}
 </style>
 
 
@@ -2010,7 +2014,7 @@ class Component extends DCLogic {
       setArt: this.setArtRef,
       setCv: this.setCvRef,
       work: [
-        { name: 'Yaper Web Dashboard', status: 'New', dot: '#2FA36B', tint: 'rgba(90, 150, 230, 0.09)', tags: 'Yaper · Web redesign', cta: 'Read case study', title: 'Making deal tracking clear on desktop', img: 'assets/images/dashboard-cover.webp', alt: 'Yaper Web Dashboard cover', url: '/yaper-web-dashboard/', arrow: '→', target: '' },
+        { name: 'Yaper Web Dashboard', status: 'New', dot: '#2FA36B', tint: 'rgba(90, 150, 230, 0.09)', tags: 'Yaper · Web redesign', cta: 'Read case study', title: 'Making deal tracking clear on desktop', img: 'assets/images/dashboard-cover-v2.webp', alt: 'Yaper Web Dashboard cover', url: '/yaper-web-dashboard/', arrow: '→', target: '' },
         { name: 'Product Revamp 3.0', status: 'Live', dot: '#2FA36B', tint: 'rgba(110, 90, 230, 0.08)', tags: 'Yaper · End-to-end', cta: 'Read case study', title: 'Making a complicated rewards product simpler', img: 'assets/images/194f76d6dd4f.webp', alt: 'Product Revamp 3.0 cover', url: '#product-revamp-3', arrow: '→', target: '' },
         { name: 'Quick Repairs', status: '', dot: '#8C8C8C', tint: 'rgba(90, 150, 230, 0.09)', tags: 'OneAssist · Service experience', cta: 'Read case study', arrow: '→', target: '', title: 'Making complex repairs simpler for customers', img: 'assets/images/9ba8c80f41e1.webp', alt: 'Quick Repairs cover', url: '#quick-repairs' },
         { name: 'Yaper Design System', status: 'Foundation', dot: '#3B82C4', tint: 'rgba(90, 150, 230, 0.09)', tags: 'Yaper · System', cta: 'Read case study', title: 'Building the system behind the product', img: 'assets/images/328a4c5e64ab.webp', alt: 'Yaper Design System cover', url: '#yaper-design-system', arrow: '→', target: '' },
